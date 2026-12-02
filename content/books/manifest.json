@@ -1,0 +1,31 @@
+{
+  "source": "owner-uploaded ZIP",
+  "subjects": [
+    {
+      "filename": "10-class-biology-textbook-e22b41ff.pdf",
+      "bytes": 77044997,
+      "pages": 132
+    },
+    {
+      "filename": "10-class-chemistry-textbook-2b3a34ee.pdf",
+      "bytes": 49124171,
+      "pages": 156
+    },
+    {
+      "filename": "10th-class-english-book-c886012a.pdf",
+      "bytes": 53238394,
+      "pages": 124
+    },
+    {
+      "filename": "10th-class-mathematics-textbook-6d5a8382.pdf",
+      "bytes": 89419699,
+      "pages": 248
+    },
+    {
+      "filename": "10th-class-physics-textbook-f8ef178b.pdf",
+      "bytes": 16137282,
+      "pages": 204
+    }
+  ],
+  "total_pages": 864
+}
